@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Företagande – Lär dig grunderna</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Företagande</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#intro">Introduktion</a></li>
+          <li><a href="#starta">Starta företag</a></li>
+          <li><a href="#ekonomi">Ekonomi</a></li>
+          <li><a href="#marknad">Marknadsföring</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+        <button id="themeToggle" class="btn">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="intro">
+      <h2>Introduktion till företagande</h2>
+      <p>Företagande handlar om att identifiera behov på marknaden och erbjuda produkter eller tjänster som skapar värde. Det kräver planering, mod och uthållighet.</p>
+    </section>
+
+    <section id="starta">
+      <h2>Starta eget företag</h2>
+      <p>För att starta eget företag behöver du en idé, en affärsplan och kunskap om vilka företagsformer som finns (enskild firma, aktiebolag, handelsbolag).</p>
+      <ul>
+        <li>Affärsidé och mål</li>
+        <li>Registrering hos Bolagsverket och Skatteverket</li>
+        <li>Budget och finansiering</li>
+      </ul>
+    </section>
+
+    <section id="ekonomi">
+      <h2>Företagsekonomi</h2>
+      <p>Ekonomi är kärnan i företagandet. Att förstå intäkter, kostnader och vinst är avgörande.</p>
+      <p><strong>Exempel:</strong> Om du säljer en produkt för 200 kr och den kostar 120 kr att producera, blir vinsten 80 kr.</p>
+    </section>
+
+    <section id="marknad">
+      <h2>Marknadsföring</h2>
+      <p>Marknadsföring handlar om att nå ut till kunderna. Det kan göras genom sociala medier, reklam, nätverkande eller mun-till-mun.</p>
+      <blockquote>“Om du inte syns – finns du inte på marknaden.”</blockquote>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <form id="contactForm">
+        <label for="name">Namn</label>
+        <input type="text" id="name" required>
+        <label for="email">E-post</label>
+        <input type="email" id="email" required>
+        <label for="message">Meddelande</label>
+        <textarea id="message" required></textarea>
+        <button type="submit" class="btn">Skicka</button>
+      </form>
+      <p id="formMessage"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Företagande – En guide till entreprenörskap.</p>
+  </footer>
+</body>
+</html>
